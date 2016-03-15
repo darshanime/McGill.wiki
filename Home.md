@@ -3,9 +3,13 @@
 ##Basic Information :
 
 **Name** : Darshan Chaudhary
+
 **e-mail** : deathbullet@gmail.com
+
 **IRC** : deathbullet
+
 **Github** : darshanime
+
 **Blog** : darshanime.github.io
 
 ##Background and Programming Skills
@@ -19,6 +23,7 @@ I would like to work on **Coders for Habitability**. The idea is to build a data
 This is a very exciting project to me because I will get to learn about and implement the latest data reduction techniques(with some papers as recent as Feb 2016). In the process of perusing the ideas, I hope to come up some of my own and contribute to the research efforts.
 
 I believe I am competent and able to complete this project because:
+
 * Prior experience
     I built a structurally similar data reduction pipeline. I worked on a age-gender detection pipeline where, like in this project, I had access to thousands of images. The processing required for the images was similar to what I shall be doing for this project; namely background subtraction, selectively removing bad frames and ultimately passing them through a convolution neural network.
 
