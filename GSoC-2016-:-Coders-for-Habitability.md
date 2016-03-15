@@ -25,12 +25,15 @@ This is a very exciting project to me because I will get to learn about and impl
 I believe I am competent and able to complete this project because:
 
 * Prior experience
+
     I built a structurally similar data reduction pipeline. I worked on a age-gender detection pipeline where, like in this project, I had access to thousands of images. The processing required for the images was similar to what I shall be doing for this project; namely background subtraction, selectively removing bad frames and ultimately passing them through a convolution neural network.
 
 * Math knowledge
+
     I have taken several machine learning courses in the past and am familiar with the math used in the data reduction techniques. Specifically, I am familiar with the majority of probability distributions, linear models for regression and classification, Neural networks, SVMs.
 
 * Open source contributions
+
     I have contributed to SymPy, a computer algebra system and part of the SciPy stack. I also have worked on Scrapy, a web scraping framework apart from a few personal software development projects.
 
 By the end of this summer, I hope to get well versed with the latest data decorrelation techniques and hope to come up with some novelties of my own in the field. I hope too to get good experience writing scientific software following the best design principles.I have no other commitments during the summer and shall sincerely dedicate the entire time to the project. 
