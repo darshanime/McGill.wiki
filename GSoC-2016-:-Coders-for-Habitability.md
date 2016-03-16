@@ -54,29 +54,29 @@ Hence, over the past decade, a suite of techniques for removing time-correlated 
 
 I did a study of the popular methods to do the same and came across these techniques which we can implement. 
 
-i. kNN regression
+1. kNN regression
 
 This is one of the earlies nonparametric approaches used to measure and remove the systematics. k-nearest neighbor kernel regression is used to map the intra-pixel gain as a function of centroid position, using a weighted sum of
 the measured fluxes instead of a predetermined function of centroid (Ballard et al. 2010).
 
-ii. BiLinearly Interpolated Subpixel Sensitivity (BLISS)
+2. BiLinearly Interpolated Subpixel Sensitivity (BLISS)
 
 It is a new technique to model two position-dependent systematics (intrapixel variability and pixelation) by mapping the pixel surface at high resolution.
 BLISS mapping uses bilinear interpolation over a photometric dataset, to predict the intrapixel response at a given (x, y) location. The procedure establishes a subpixel rectangular grid of node points, referred to as “knots,” spanning the dataset. Each knot is assigned the mean flux value from among all points in the dataset for which that knot point is the nearest. The intra-pixel gain at a given data point is then computed from the knot fluxes via bilinear interpolation to the point (x, y).
 
-iii. Independent Component Analysis
+3. Independent Component Analysis
 
 ICA is a non-parametric technique for separating blended signals, with little specific a
 priori knowledge of their structure. In contrast to principle component analysis, ICA does not assume that the statistically independent signals follow Gaussian distributions, and in fact attempts to maximize the non-Gaussianity after separation.
 
-iv. Pixel Level decorrelation
+4. Pixel Level decorrelation
 
 The pixel level decorrelation technique (Deming et al. 2015) is a parametric method that expresses the correlated
 noise in terms of a Taylor expansion sum of individual pixel values, instead of a function of centroid position. The
 Taylor expansion partial derivatives become linear coefficients multiplying the (normalized) pixel values, a function
 that can be fit and removed.
 
-v. Gaussian Process models
+5. Gaussian Process models
 
 Gaussian process regression is a procedure for using the correlation properties of a dataset to predict the value at an arbitrary point.
 
