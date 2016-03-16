@@ -65,12 +65,11 @@ BLISS mapping uses bilinear interpolation over a photometric dataset, to predict
 
 3. **Independent Component Analysis**
 
-    ICA is a non-parametric technique for separating blended signals, with little specific a
-priori knowledge of their structure. In contrast to principle component analysis, ICA does not assume that the statistically independent signals follow Gaussian distributions, and in fact attempts to maximize the non-Gaussianity after separation.
+    ICA is a non-parametric technique for separating blended signals, with little specific a priori knowledge of their structure. In contrast to principle component analysis, ICA does not assume that the statistically independent signals follow Gaussian distributions, and in fact attempts to maximize the non-Gaussianity after separation.
 
 4. **Pixel Level decorrelation**
 
-    The pixel level decorrelation technique (Deming et al. 2015) is a parametric method that expresses the correlated
+    The pixel level decorrelation technique is a parametric method that expresses the correlated
 noise in terms of a Taylor expansion sum of individual pixel values, instead of a function of centroid position. The
 Taylor expansion partial derivatives become linear coefficients multiplying the (normalized) pixel values, a function
 that can be fit and removed.
@@ -79,7 +78,9 @@ that can be fit and removed.
 
     Gaussian process regression is a procedure for using the correlation properties of a dataset to predict the value at an arbitrary point.
 
-These techniques were used in the Data Challenge 2015 and are documented in this paper. The citations of the paper can be used to refer to the original papers and the methods can be implemented by refering to them. 
 
+These techniques were used in the Data Challenge 2015 and are documented in [this](http://arxiv.org/pdf/1601.05101v2.pdf) paper. The citations of the paper can be used to refer to the original papers and the methods can be implemented by referring to them. I am confident of being successfully being able to convert the literature into code with the mentorship of Prof. Nicolas Cowan.
 
+##Timeline
+TODO
 
