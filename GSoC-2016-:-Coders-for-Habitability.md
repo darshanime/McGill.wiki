@@ -6,8 +6,6 @@
 
 **e-mail** : deathbullet@gmail.com
 
-**IRC** : deathbullet
-
 **Github** : darshanime
 
 **Blog** : darshanime.github.io
@@ -38,7 +36,51 @@ I believe I am competent and able to complete this project because:
 
     I have contributed to SymPy, a computer algebra system and part of the SciPy stack. I also have worked on Scrapy, a web scraping framework apart from a few personal software development projects.
 
-By the end of this summer, I hope to get well versed with the latest data decorrelation techniques and hope to come up with some novelties of my own in the field. I hope too to get good experience writing scientific software following the best design principles.I have no other commitments during the summer and shall sincerely dedicate the entire time to the project. 
+By the end of this summer, I hope to get well versed with the latest data decorrelation techniques and hope to come up with some novelties of my own in the field. I hope too to get good experience writing scientific software following the best design principles. Completing this project will get me the confidence to handle large datasets, convert latest research into code, write good software. These skills will enable me to conduct further research a
+I have no other commitments during the summer and shall sincerely dedicate the entire time to the project. 
 
 It would be the experience of a lifetime to travel to Montreal and work with McGill Space Institute. However, if that is not possible, I can work remotely as well.
+
+##Implementation
+
+The main objective of the project is to write a data reduction pipeline. I considered the observations made by the IRAC, the most widely instrument on the *Spitzer* for observing exoplanets, specifically the IRAC data challenge 2015. The main instrumental effect affecting Spitzer /IRAC data at 4.5 μm is due to pointing variations and intra-pixel gain variations and spacecraft-induced motion, so called pixel-phase effect.
+
+The measured flux from the star is correlated with its position on the detector, hence the idea of correcting the data with a polynomial function of the stellar centroid. 
+Another method that was tried was to use a simple radial function from a pixel’s center. 
+
+It soon became clear, however, that a single polynomial surface does not sufficiently describe the intra-pixel gain variations. Multiple reanalyses of the same datasets with the polynomial method show that, in some cases, results can be sensitive to some specific options/variants, such as the degree of the polynomial adopted, partial data rejection, including temporal or other decorrelations.
+
+Hence, over the past decade, a suite of techniques for removing time-correlated noise in IRAC data has been developed. I would be working to implement these latest techniques in the project to reliably decorrelate the data.
+
+I did a study of the popular methods to do the same and came across these techniques which we can implement. 
+
+i. kNN regression
+
+This is one of the earlies nonparametric approaches used to measure and remove the systematics. k-nearest neighbor kernel regression is used to map the intra-pixel gain as a function of centroid position, using a weighted sum of
+the measured fluxes instead of a predetermined function of centroid (Ballard et al. 2010).
+
+ii. BiLinearly Interpolated Subpixel Sensitivity (BLISS)
+
+It is a new technique to model two position-dependent systematics (intrapixel variability and pixelation) by mapping the pixel surface at high resolution.
+BLISS mapping uses bilinear interpolation over a photometric dataset, to predict the intrapixel response at a given (x, y) location. The procedure establishes a subpixel rectangular grid of node points, referred to as “knots,” spanning the dataset. Each knot is assigned the mean flux value from among all points in the dataset for which that knot point is the nearest. The intra-pixel gain at a given data point is then computed from the knot fluxes via bilinear interpolation to the point (x, y).
+
+iii. Independent Component Analysis
+
+ICA is a non-parametric technique for separating blended signals, with little specific a
+priori knowledge of their structure. In contrast to principle component analysis, ICA does not assume that the statistically independent signals follow Gaussian distributions, and in fact attempts to maximize the non-Gaussianity after separation.
+
+iv. Pixel Level decorrelation
+
+The pixel level decorrelation technique (Deming et al. 2015) is a parametric method that expresses the correlated
+noise in terms of a Taylor expansion sum of individual pixel values, instead of a function of centroid position. The
+Taylor expansion partial derivatives become linear coefficients multiplying the (normalized) pixel values, a function
+that can be fit and removed.
+
+v. Gaussian Process models
+
+Gaussian process regression is a procedure for using the correlation properties of a dataset to predict the value at an arbitrary point.
+
+These techniques were used in the Data Challenge 2015 and are documented in this paper. The citations of the paper can be used to refer to the original papers and the methods can be implemented by refering to them. 
+
+
 
