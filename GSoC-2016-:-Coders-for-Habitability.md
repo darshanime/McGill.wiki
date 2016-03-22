@@ -102,6 +102,7 @@ Goal :
 **Goal**
 
 I will implement the base pipeline in the first two weeks. This involves writing the API for 
+
 1. Opening and reading FITS files
 2. Dealing with `nan` values
 3. Finding the centroid of the sources
@@ -113,37 +114,37 @@ This preprocessing will be common for all the various methods
 
 **Goal**
 
-Implement the kNN regression method using the reference paper mentioned. It would take in the preprocessed data and output a light curve for the exoplanet. 
+Implement the **kNN regression** method using the reference paper mentioned. It would take in the preprocessed data and output a light curve for the exoplanet. 
 Write documentation and tests. 
 
 ### **Week 5, 6**
 
 **Goal**
 
-Implement the BLISS method using the reference paper mentioned. 
+Implement the **BLISS method** using the reference paper mentioned. 
 Write documentation and tests.
 
-**Midterm Evaluation**
+### **Midterm Evaluation**
 
 ### **Week 7, 8**
 
 **Goal**
 
-Work on the ICA method for analyzing the data. 
+Work on the **ICA method** for analyzing the data. 
 Documentation and tests.
 
 ### **Week 9, 10**
 
 **Goal**
 
-Finish Pixel Level Decorrelation method. Tests and documentation.
+Finish **Pixel Level Decorrelation** method. Tests and documentation.
 
 
 ### **Week 11, 12**
 
 **Goal**
 
-Complete Gaussian Process models along with tests and documentation. 
+Complete **Gaussian Process models** along with tests and documentation. 
 
 ### **Week 13**
 
