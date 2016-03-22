@@ -41,7 +41,7 @@ By the end of this summer, I hope to get well versed with the latest data decorr
 It would be the experience of a lifetime to travel to Montreal and work with McGill Space Institute. However, if that is not possible, I can work remotely as well.
 
 ##Implementation
-###Reference paper [link](http://arxiv.org/pdf/1601.05101v2.pdf).
+#####Reference paper [link](http://arxiv.org/pdf/1601.05101v2.pdf).
 
 The main objective of the project is to write a data reduction pipeline. I considered the observations made by the IRAC, the most widely instrument on the *Spitzer* for observing exoplanets, specifically the data provided for the IRAC data challenge 2015. The main instrumental effect affecting Spitzer /IRAC data at 4.5 μm is due to the pointing variations and intra-pixel gain variations and spacecraft-induced motion, so called pixel-phase effect.
 
