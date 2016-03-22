@@ -46,7 +46,7 @@ The main objective of the project is to write a data reduction pipeline. I consi
 
 The measured flux from the star is correlated with its position on the detector, hence initially, researchers tried correcting the data with a polynomial function of the stellar centroid. Another method that was tried was to use a simple radial function from a pixel’s center. 
 
-It soon became clear, however, that a single polynomial surface does not sufficiently describe the intra-pixel gain variations. Multiple reanalyses of the same datasets with the polynomial method show that, in some cases, results can be sensitive to some specific options/variants, such as the degree of the polynomial adopted, partial data rejection, including temporal or other decorrelations.
+It soon became clear, however, that a single polynomial surface does not sufficiently describe the intra-pixel gain variations. Multiple reanalysis of the same datasets with the polynomial method show that, in some cases, results can be sensitive to some specific options/variants, such as the degree of the polynomial adopted, partial data rejection, including temporal or other decorrelations.
 
 Hence, over the past decade, a suite of techniques for removing time-correlated noise in IRAC data have been developed. I would be working to implement these latest techniques in the project to reliably decorrelate the data.
 
@@ -61,20 +61,20 @@ This [reference paper](http://arxiv.org/pdf/1601.05101v2.pdf) has been very help
 
 2. **BiLinearly Interpolated Subpixel Sensitivity (BLISS)**
 
-Reference paper : [Stevenson et al](http://arxiv.org/pdf/1108.2057.pdf)
+    Reference paper : [Stevenson et al](http://arxiv.org/pdf/1108.2057.pdf)
 
-    It is a new technique to model two position-dependent systematics (intrapixel variability and pixelation) by mapping the pixel surface at high resolution.
-BLISS mapping uses bilinear interpolation over a photometric dataset, to predict the intrapixel response at a given (x, y) location. The procedure establishes a subpixel rectangular grid of node points, referred to as “knots,” spanning the dataset. Each knot is assigned the mean flux value from among all points in the dataset for which that knot point is the nearest. The intra-pixel gain at a given data point is then computed from the knot fluxes via bilinear interpolation to the point (x, y).
+    It is a new technique to model two position-dependent systematics (intra-pixel variability and pixelation) by mapping the pixel surface at high resolution.
+BLISS mapping uses bilinear interpolation over a photometric dataset, to predict the intra-pixel response at a given (x, y) location. The procedure establishes a sub-pixel rectangular grid of node points, referred to as “knots,” spanning the dataset. Each knot is assigned the mean flux value from among all points in the dataset for which that knot point is the nearest. The intra-pixel gain at a given data point is then computed from the knot fluxes via bilinear interpolation to the point (x, y).
 
 3. **Independent Component Analysis**
 
-Reference paper : [Morello et al](http://arxiv.org/pdf/1601.03959v3.pdf)
+    Reference paper : [Morello et al](http://arxiv.org/pdf/1601.03959v3.pdf)
 
     ICA is a non-parametric technique for separating blended signals, with little specific a priori knowledge of their structure. In contrast to principle component analysis, ICA does not assume that the statistically independent signals follow Gaussian distributions, and in fact attempts to maximize the non-Gaussianity after separation.
 
 4. **Pixel Level Decorrelation**
 
-Reference papers : [Deming et al](http://arxiv.org/pdf/1411.7404v2.pdf), [Wong et al.](http://www.lpl.arizona.edu/~showman/publications/wong-etal-2015.pdf)
+    Reference papers : [Deming et al](http://arxiv.org/pdf/1411.7404v2.pdf), [Wong et al.](http://www.lpl.arizona.edu/~showman/publications/wong-etal-2015.pdf)
 
     The pixel level decorrelation technique is a parametric method that expresses the correlated
 noise in terms of a Taylor expansion sum of individual pixel values, instead of a function of centroid position. The
@@ -83,7 +83,7 @@ that can be fit and removed.
 
 5. **Gaussian Process models**
 
-Reference paper : [Evans et al](http://arxiv.org/pdf/1504.05942v1.pdf)
+    Reference paper : [Evans et al](http://arxiv.org/pdf/1504.05942v1.pdf)
 
     Gaussian process regression is a procedure for using the correlation properties of a dataset to predict the value at an arbitrary point.
 
@@ -112,10 +112,13 @@ This preprocessing will be common for all the various methods
 ### **Week 3, 4**
 
 **Goal**
+
 Implement the kNN regression method using the reference paper mentioned. It would take in the preprocessed data and output a light curve for the exoplanet. 
 Write documentation and tests. 
 
 ### **Week 5, 6**
+
+**Goal**
 
 Implement the BLISS method using the reference paper mentioned. 
 Write documentation and tests.
@@ -124,17 +127,26 @@ Write documentation and tests.
 
 ### **Week 7, 8**
 
+**Goal**
+
 Work on the ICA method for analyzing the data. 
 Documentation and tests.
 
 ### **Week 9, 10**
+
+**Goal**
 
 Finish Pixel Level Decorrelation method. Tests and documentation.
 
 
 ### **Week 11, 12**
 
+**Goal**
+
 Complete Gaussian Process models along with tests and documentation. 
 
-### **Week 13** <br>
-Buffer period. Resolve any backlogs if present. 
+### **Week 13**
+
+**Goal**
+
+Buffer period. Resolve any backlogs if present
