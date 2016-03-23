@@ -97,7 +97,7 @@ I am confident of being successfully being able to convert the literature into c
 
 ##Demo Exercises
 
-Along with the application for this project, the applicant was asked to write a basic data pipeline that takes in the FITS images and outputs a flux vs. time curve for the exoplanet. I have completed the exercise, it can be viewed [here]()
+Along with the application for this project, the applicant was asked to write a basic data pipeline that takes in the FITS images and outputs a flux vs. time curve for the exoplanet. I have completed the exercise, it can be viewed [here](https://github.com/darshanime/McGill/blob/master/demo_excercies.ipynb)
 
 I also would like to strengthen my application by sharing that I fulfill the qualifications for the **Gravitational Waves, Pulsars and NANOGrav** project as well and hence can assist the student working on the project full time by discussing problems or helping review his/her code. I have completed the exercise for this project too, it can be seen [here](http://darshanime.github.io/McGill). 
 
