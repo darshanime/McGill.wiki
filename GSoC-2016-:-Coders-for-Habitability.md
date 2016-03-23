@@ -36,9 +36,9 @@ I believe I am competent and able to complete this project because:
 
 By the end of this summer, I hope to get well versed with the latest data decorrelation techniques and hope to come up with some novelties of my own in the field. I hope too to get good experience writing scientific software following the best design principles. Completing this project will get me the confidence to handle large datasets, convert latest research into code and write robust software. These skills will enable me to conduct further independent research on the topic. 
 
-After my undergraduation, I would like to pursue postgraduation in data science. This project will be the best step forward in that direction. The experience, both in terms of Maths and software development will be invaluable in my research efforts. I have a solid Math background and this project will expose me to a suite of data analysis techniques, from which I can learn and come up with some novelties of my own. 
+After my undergraduation, I would like to pursue postgraduation in data science. This project will be the best step forward in that direction. The experience, both in terms of Maths and software development will be invaluable in my research efforts. This project will expose me to a suite of data analysis techniques, from which I can learn and come up with some novelties of my own. 
 
-That being said, I will have to prepare myself for the challenges that will inevitably come in the way. I will have to learn more about the astronomy details and will consult my mentor for the same. The main challenge of this project will be the precision required to get reliable results and the large datasets. I look forward to discuss methods to solve these problems with my mentor. 
+I am ready to face the challenges that will inevitably come in the way. I have to learn more about the astronomy details and will consult my mentor for the same. The main challenge of this project will be the precision required to get reliable results and the large datasets. I look forward to tackling these problems with the guidance of my mentor. 
 
 I can consider myself as an outsider to the study of exoplanets and their light curves. However, I can offer fresh perspectives because in the end, the problem is really a mathematical one. In my projects and coursework, I have been exposed to different kinds of problems, I can use that experience here to look at the problem in a new way, learning some Astronomy along the way. 
 
@@ -48,7 +48,7 @@ I have no other commitments during the summer and shall sincerely dedicate the e
 
 ##Implementation
 
-The main objective of the project is to write a data reduction pipeline. I considered the observations made by the IRAC, the most widely instrument on the *Spitzer* for observing exoplanets, specifically the data provided for the IRAC data challenge 2015. The main instrumental effect affecting Spitzer /IRAC data at 4.5 μm is due to the pointing variations and intra-pixel gain variations and spacecraft-induced motion, so called pixel-phase effect.
+The main objective of the project is to write a data reduction pipeline. The major instrumental effect affecting Spitzer /IRAC data at 4.5 μm is due to the pointing variations and intra-pixel gain variations and spacecraft-induced motion, so called pixel-phase effect.
 
 The measured flux from the star is correlated with its position on the detector, hence initially, researchers tried correcting the data with a polynomial function of the stellar centroid. Another method that was tried was to use a simple radial function from a pixel’s center. 
 
@@ -63,7 +63,7 @@ This [reference paper](http://arxiv.org/pdf/1601.05101v2.pdf) has been very help
 
     Reference paper : [Lewis et al.](http://iopscience.iop.org/article/10.1088/0004-637X/766/2/95/meta;jsessionid=82C8E74FCF1DFFFCCF350301F693A15F.c3.iopscience.cld.iop.org)
 
-    This is one of the earlies nonparametric approaches used to measure and remove the systematics in the data. k-nearest neighbor kernel regression is used to map the intra-pixel gain as a function of centroid position, using a weighted sum of the measured fluxes instead of a predetermined function of centroid.
+    This is one of the earliest nonparametric approaches used to measure and remove the systematics in the data. k-nearest neighbor kernel regression is used to map the intra-pixel gain as a function of centroid position, using a weighted sum of the measured fluxes instead of a predetermined function of centroid.
 
 2. **BiLinearly Interpolated Subpixel Sensitivity (BLISS)**
 
@@ -99,7 +99,7 @@ I am confident of being successfully being able to convert the literature into c
 
 Along with the application for this project, the applicant was asked to write a basic data pipeline that takes in the FITS images and outputs a flux vs. time curve for the exoplanet. I have completed the exercise, it can be viewed [here]()
 
-I also would like to strengthen my application by sharing that I fulfill the qualifications for the **Gravitational Waves, Pulsars and NANOGrav** project as well and hence can assist the student working on the project full time by discussing problems or helping review their code. I have completed the exercise for this project too, it can be seen [here](http://darshanime.github.io/McGill). 
+I also would like to strengthen my application by sharing that I fulfill the qualifications for the **Gravitational Waves, Pulsars and NANOGrav** project as well and hence can assist the student working on the project full time by discussing problems or helping review his/her code. I have completed the exercise for this project too, it can be seen [here](http://darshanime.github.io/McGill). 
 
 As asked, I have created dynamic plot visualization with:
 - different colors for the data points depending on the value of the `Binary` variable 
@@ -112,7 +112,7 @@ As asked, I have created dynamic plot visualization with:
 
 Goal : 
 
-* This will be crucial time for me, to revise my Math concepts and learn new techniques, methods that I would need to complete this project. I would also, in consultation with my mentor, prepare a blueprint for the implementation of the different techniques. I plan to have all the big details in place for the methods so that I can start coding effectively when the coding period starts.
+* This will be crucial time for me. I will revise my Math concepts and learn new techniques, methods that I would need to complete this project. I would also, in consultation with my mentor, prepare a blueprint for the implementation of the different techniques. I plan to have all the big details in place for the methods so that I can start coding effectively when the coding period starts.
 
 ### **Week 1, 2**
 
@@ -125,7 +125,7 @@ I will implement the base pipeline in the first two weeks. This involves writing
 3. Finding the centroid of the sources
 4. Background subtraction using `mean`, `median` subtraction
 
-This preprocessing will be common for all the various methods
+This preprocessing will be common for all the methods
 
 ### **Week 3, 4**
 
@@ -169,7 +169,8 @@ Complete **Gaussian Process models** along with tests and documentation.
 
 **Goal**
 
-Implement any new novel method that I come up with. After having spent the entire summer with the different techniques, I could surely think about new ways of looking at the problem. 
-
+Implement any new novel method that I come up with. After having spent the entire summer with the different techniques, I am sure to have a few ideas of my own. 
 
 Buffer period. Resolve any backlogs if present. 
+
+_____________________
