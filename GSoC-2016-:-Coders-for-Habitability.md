@@ -34,9 +34,17 @@ I believe I am competent and able to complete this project because:
 
     I have contributed to SymPy, a computer algebra system and part of the SciPy stack. I also have worked on Scrapy, a web scraping framework apart from a few personal software development projects.
 
-By the end of this summer, I hope to get well versed with the latest data decorrelation techniques and hope to come up with some novelties of my own in the field. I hope too to get good experience writing scientific software following the best design principles. Completing this project will get me the confidence to handle large datasets, convert latest research into code and write good software. These skills will enable me to conduct further independent research on the topic. I have no other commitments during the summer and shall sincerely dedicate the entire time to the project. 
+By the end of this summer, I hope to get well versed with the latest data decorrelation techniques and hope to come up with some novelties of my own in the field. I hope too to get good experience writing scientific software following the best design principles. Completing this project will get me the confidence to handle large datasets, convert latest research into code and write robust software. These skills will enable me to conduct further independent research on the topic. 
 
-It would be the experience of a lifetime to travel to Montreal and work with McGill Space Institute. However, if that is not possible, I can work remotely as well.
+After my undergraduation, I would like to pursue postgraduation in data science. This project will be the best step forward in that direction. The experience, both in terms of Maths and software development will be invaluable in my research efforts. I have a solid Math background and this project will expose me to a suite of data analysis techniques, from which I can learn and come up with some novelties of my own. 
+
+That being said, I will have to prepare myself for the challenges that will inevitably come in the way. I will have to learn more about the astronomy details and will consult my mentor for the same. The main challenge of this project will be the precision required to get reliable results and the large datasets. I look forward to discuss methods to solve these problems with my mentor. 
+
+I can consider myself as an outsider to the study of exoplanets and their light curves. However, I can offer fresh perspectives because in the end, the problem is really a mathematical one. In my projects and coursework, I have been exposed to different kinds of problems, I can use that experience here to look at the problem in a new way, learning some Astronomy along the way. 
+
+I have no other commitments during the summer and shall sincerely dedicate the entire time to the project. 
+
+**It would be the experience of a lifetime to travel to Montreal and work with McGill Space Institute in person. However, if that is not possible, I can work remotely as well.**
 
 ##Implementation
 
@@ -161,4 +169,7 @@ Complete **Gaussian Process models** along with tests and documentation.
 
 **Goal**
 
-Buffer period. Resolve any backlogs if present
+Implement any new novel method that I come up with. After having spent the entire summer with the different techniques, I could surely think about new ways of looking at the problem. 
+
+
+Buffer period. Resolve any backlogs if present. 
