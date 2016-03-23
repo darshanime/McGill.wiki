@@ -59,26 +59,20 @@ Hence, over the past decade, a suite of techniques for removing time-correlated 
 I did a study of the popular methods to do the same and came across these techniques which we can implement. 
 This [reference paper](http://arxiv.org/pdf/1601.05101v2.pdf) has been very helpful in providing a nice summary of all the various methods.
 
-1. **kNN regression**
-
-    Reference paper : [Lewis et al.](http://iopscience.iop.org/article/10.1088/0004-637X/766/2/95/meta;jsessionid=82C8E74FCF1DFFFCCF350301F693A15F.c3.iopscience.cld.iop.org)
-
-    This is one of the earliest nonparametric approaches used to measure and remove the systematics in the data. k-nearest neighbor kernel regression is used to map the intra-pixel gain as a function of centroid position, using a weighted sum of the measured fluxes instead of a predetermined function of centroid.
-
-2. **BiLinearly Interpolated Subpixel Sensitivity (BLISS)**
+1. **BiLinearly Interpolated Subpixel Sensitivity (BLISS)**
 
     Reference paper : [Stevenson et al](http://arxiv.org/pdf/1108.2057.pdf)
 
     It is a new technique to model two position-dependent systematics (intra-pixel variability and pixelation) by mapping the pixel surface at high resolution.
 BLISS mapping uses bilinear interpolation over a photometric dataset, to predict the intra-pixel response at a given (x, y) location. The procedure establishes a sub-pixel rectangular grid of node points, referred to as “knots,” spanning the dataset. Each knot is assigned the mean flux value from among all points in the dataset for which that knot point is the nearest. The intra-pixel gain at a given data point is then computed from the knot fluxes via bilinear interpolation to the point (x, y).
 
-3. **Independent Component Analysis**
+2. **Independent Component Analysis**
 
     Reference paper : [Morello et al](http://arxiv.org/pdf/1601.03959v3.pdf)
 
     ICA is a non-parametric technique for separating blended signals, with little specific a priori knowledge of their structure. In contrast to principle component analysis, ICA does not assume that the statistically independent signals follow Gaussian distributions, and in fact attempts to maximize the non-Gaussianity after separation.
 
-4. **Pixel Level Decorrelation**
+3. **Pixel Level Decorrelation**
 
     Reference papers : [Deming et al](http://arxiv.org/pdf/1411.7404v2.pdf), [Wong et al.](http://www.lpl.arizona.edu/~showman/publications/wong-etal-2015.pdf)
 
@@ -86,6 +80,12 @@ BLISS mapping uses bilinear interpolation over a photometric dataset, to predict
 noise in terms of a Taylor expansion sum of individual pixel values, instead of a function of centroid position. The
 Taylor expansion partial derivatives become linear coefficients multiplying the normalized pixel values, a function
 that can be fit and removed.
+
+4. **kNN regression**
+
+    Reference paper : [Lewis et al.](http://iopscience.iop.org/article/10.1088/0004-637X/766/2/95/meta;jsessionid=82C8E74FCF1DFFFCCF350301F693A15F.c3.iopscience.cld.iop.org)
+
+    This is one of the earliest nonparametric approaches used to measure and remove the systematics in the data. k-nearest neighbor kernel regression is used to map the intra-pixel gain as a function of centroid position, using a weighted sum of the measured fluxes instead of a predetermined function of centroid.
 
 5. **Gaussian Process models**
 
